@@ -2,7 +2,7 @@
 - VPS stands for a Virtual Private Server, basically a server you rent.
 - You would also need to buy a domain name if you want to use this method as running a server directly on an IP isn't ideal.
 
-I am following [[this guide by Corey Schafer](https://github.com/CoreyMSchafer/FastAPI-18-Deployment-VPS/blob/main/vps_setup.txt)](https://github.com/CoreyMSchafer/FastAPI-18-Deployment-VPS/blob/main/vps_setup.txt) on how to setup a VPS for FastAPI apps but with some modifications of my own.
+I am following [this guide by Corey Schafer](https://github.com/CoreyMSchafer/FastAPI-18-Deployment-VPS/blob/main/vps_setup.txt) on how to setup a VPS for FastAPI apps but with some modifications of my own.
 
 His app was running directly on the server (bare metal deployment) while we are going to be using Docker.
 
