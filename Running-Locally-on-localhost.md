@@ -1,10 +1,9 @@
-# Running Locally on localhost
 - This is the simplest way to run Morpheus MD
 - After cloning the repo you can essentially use the **base features** such as Markdown to PDF conversion **totally offline**
 - The **AI features** would require an **internet connection** to access Gemini API
 
-## Steps to run locally on localhost
-### 1. Installing dependencies
+# Steps to run locally on localhost
+## 1. Installing dependencies
 
 - You need to have the following dependencies installed on your system:
 	- `uv` 
@@ -20,25 +19,25 @@
 		- I'm assuming you're using `homebrew` as your package manager
 
 
-#### On Debian/Ubuntu based distros
+### On Debian/Ubuntu based distros
 ```bash
 sudo apt update
 sudo apt install git curl pandoc weasyprint -y
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-#### On Fedora/Red Hat based distros
+### On Fedora/Red Hat based distros
 ```bash
 sudo dnf install git curl pandoc weasyprint -y
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-#### On Arch(btw) and Arch based distros
+### On Arch(btw) and Arch based distros
 ```bash
 sudo pacman -Syu --needed git pandoc python-weasyprint uv 
 ```
 
-#### On macOS
+### On macOS
 - To install `homebrew`
 ```zsh
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -49,7 +48,7 @@ brew install git pandoc weasyprint uv
 ```
 
 
-### 2. Clone the repo and installing python packages
+## 2. Clone the repo and installing python packages
 - Clone the repo
 ```bash
 git clone --depth 1 https://github.com/BhaswarDutta/morpheus_md.git
@@ -65,13 +64,13 @@ cd morpheus_md/backend
 uv sync
 ```
 
-### 3. Setup your Gemini API Key
+## 3. Setup your Gemini API Key
 - Inside the `backend` directory you need to create a file called `.env`
 ```bash
 touch .env
 ```
 
-- Go to [Google AI Studio](https://aistudio.google.com/) and get your free API key
+- Go to [[Google AI Studio](https://aistudio.google.com/)](https://aistudio.google.com/) and get your free API key
 - Add the API key to the `.env` file
 -  The following should be the contents of the file
 ```
@@ -89,7 +88,7 @@ uv run test_gemini_api.py
 🤖 Gemini 3 says: Morpheus is online.
 ```
 
-### 4. Run the project
+## 4. Run the project
 - Use `uv` to run the project
 ```bash
 uv run fastapi dev main.py
