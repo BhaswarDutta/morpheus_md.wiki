@@ -1,4 +1,4 @@
-- This is how my demo is currently running at [[morpheus-md.cloud](https://morpheus-md.cloud/)](https://morpheus-md.cloud/)
+- This is how my demo is currently running at [morpheus-md.cloud](https://morpheus-md.cloud/)
 - VPS stands for a Virtual Private Server, basically a server you rent.
 - You would also need to buy a domain name if you want to use this method as running a server directly on an IP isn't ideal.
 
