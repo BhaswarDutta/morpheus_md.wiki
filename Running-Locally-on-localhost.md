@@ -71,7 +71,7 @@ uv sync
 touch .env
 ```
 
-- Go to [[Google AI Studio](https://aistudio.google.com/)](https://aistudio.google.com/) and get your free API key
+- Go to [Google AI Studio](https://aistudio.google.com/) and get your free API key
 - Add the API key to the `.env` file
 -  The following should be the contents of the file
 ```
