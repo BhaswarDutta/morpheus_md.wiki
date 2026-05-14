@@ -626,7 +626,7 @@ Create the environment file:
 ```bash
 nano backend/.env
 ```
-- Go to [[Google AI Studio](https://aistudio.google.com/)](https://aistudio.google.com/) and get your free API key
+- Go to [Google AI Studio](https://aistudio.google.com/)and get your free API key
 - Add your Gemini API key:
 ```env
 GOOGLE_API_KEY=your_actual_key_here
